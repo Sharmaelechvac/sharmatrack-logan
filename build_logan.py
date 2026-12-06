@@ -121,7 +121,7 @@ page = """<!DOCTYPE html>
     <div class="duo"><span class="duo-card"><img class="duo-sharma" src="../logo.png?v=2" alt="Sharma Electric &amp; HVAC"></span><span class="duo-card"><img class="duo-logan" src="../logo-logan.png" alt="Logan Construction Group"></span></div>
     <h1>16051 Vetta Dr</h1>
     <div class="city">Montverde, FL</div>
-    <div class="lic">Sharma Electric &amp; HVAC · Lic. EC13013924 · CAC1823596</div>
+    <div class="lic">Sharma Electric &amp; HVAC</div>
     <div class="meta">
       <span class="tile"><i data-i18n="builder">Builder</i><b>Logan Construction</b></span>
       <span class="tile"><i>Job</i><b>Lot 69 · Bella Collina</b></span>
